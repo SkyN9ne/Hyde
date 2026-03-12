@@ -7,12 +7,12 @@ license = "MIT"
 
 [tool.poetry.dependencies]
 python = "^3.10"
-Pillow = "^8.4.0"
+Pillow = "^12.1.1"
 coloredlogs = "^15.0.1"
 
 [tool.poetry.dev-dependencies]
 pylint = "^2.12.1"
-black = "^21.11b1"
+black = "^26.3"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
